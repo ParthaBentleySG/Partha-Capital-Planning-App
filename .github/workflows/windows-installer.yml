@@ -1,0 +1,1 @@
+Place .github/workflows/windows-installer.yml in the root of your GitHub repository. The repository must contain package.json, package-lock.json, main.js and index.html from the Partha CP Electron project. Run Actions > Build Partha CP Windows Installer > Run workflow. Download the artifact after a successful build. The installer is unsigned and requires Bentley InfoSec approval.
